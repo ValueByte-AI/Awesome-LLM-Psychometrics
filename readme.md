@@ -709,3 +709,4 @@ This review examines the emerging integration of AI Foundation Models (FMs) into
 
 - **Towards Personalized Explanations for Health Simulations: A Mixed-Methods Framework for Stakeholder-Centric Summarization**, 2025, [[paper](https://arxiv.org/abs/2509.04646)]
 - **Open Benchmark of AI Impact on Humans (ImpactBench): An Expert-Guided, Open Platform for the Holistic Evaluation of AI Impact on Humans**, 2026.10, [[paper](https://arxiv.org/abs/2610.20690)]
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
